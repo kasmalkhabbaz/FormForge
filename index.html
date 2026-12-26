@@ -15,12 +15,20 @@
 
 <header class="nav">
   <a class="wordmark" href="#app" dir="ltr">Form Forge</a>
-  <nav class="links" aria-label="التنقل الرئيسي">
-    <a href="#app">التطبيق</a>
-    <a href="#compare">المميزات</a>
-    <a href="#download">التنزيل</a>
-  </nav>
+  <div class="menu" id="menu">
+    <nav class="links" aria-label="التنقل الرئيسي">
+      <a href="#app">التطبيق</a>
+      <a href="#compare">المميزات</a>
+      <a href="#download">التنزيل</a>
+      <a href="#support">الدعم</a>
+    </nav>
+    <a class="gh-stars" href="https://github.com/kasmalkhabbaz/FormForge" aria-label="المشروع على GitHub">
+      <span class="gh-stars-name"><svg class="gh" viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span class="gh-stars-text">المشروع على <span dir="ltr">GitHub</span></span></span>
+      <span class="gh-stars-count" data-stars hidden><svg class="star" viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M8 .9l2.2 4.5 4.9.7-3.5 3.5.8 4.9L8 12.200l-4.400 2.300.8-4.900L.9 6.100l4.900-.7z"/></svg><span data-stars-num></span></span>
+    </a>
+  </div>
   <a class="btn btn-sm" href="#download">تنزيل</a>
+  <button class="menu-btn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
 </header>
 
 <main>
@@ -139,9 +147,34 @@
           </div>
           <p class="dl-note" id="dl-note" aria-live="polite">للتثبيت على Windows 64-bit&rlm;، 32 ميغابايت.</p>
           <a class="btn btn-invert" id="dl-link" href="#">تنزيل Form Forge</a>
-          <!-- TODO: ضع رابط المشروع الحقيقي هنا بدل # -->
-          <a class="dl-proj" href="#"><svg class="gh" viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span>رابط المشروع</span></a>
+          <a class="dl-proj" href="https://github.com/kasmalkhabbaz/FormForge"><svg class="gh" viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span class="dl-proj-text">رابط المشروع</span><span class="dl-stars" data-stars hidden><svg class="star" viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M8 .9l2.2 4.5 4.9.7-3.5 3.5.8 4.9L8 12.200l-4.400 2.300.8-4.900L.9 6.100l4.900-.7z"/></svg><span data-stars-num></span></span></a>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="support" class="support-sec">
+    <div class="wrap dl-grid">
+      <div class="dl-copy">
+        <h2 class="reveal">واجهتك مشكلة؟</h2>
+        <p class="reveal">اكتب ما حدث معك، وسيُفتح البلاغ جاهزًا على <span class="ltr" dir="ltr">GitHub</span> لتراجعه وترسله.</p>
+      </div>
+
+      <div class="win reveal" data-ui>
+        <div class="win-bar">
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          <span class="win-title">الإبلاغ عن مشكلة</span>
+        </div>
+        <!-- a plain GET form: GitHub fills its new-issue page from title and body, so no server or token is needed -->
+        <form class="issue-form" id="issue-form" action="https://github.com/kasmalkhabbaz/FormForge/issues/new" method="get" target="_blank" rel="noopener">
+          <label for="issue-title">المشكلة باختصار</label>
+          <input id="issue-title" name="title" type="text" dir="auto" maxlength="80" required autocomplete="off" placeholder="مثال: يتوقف البرنامج عند حفظ النموذج">
+          <label for="issue-body">ماذا حدث؟</label>
+          <textarea id="issue-body" name="body" dir="auto" rows="5" required aria-describedby="issue-note" placeholder="ماذا كنت تفعل، وما الذي ظهر لك؟"></textarea>
+          <p class="issue-error" id="issue-error" role="alert" hidden></p>
+          <button class="btn" type="submit">متابعة على GitHub</button>
+          <p class="dl-note" id="issue-note">تحتاج إلى حساب على <span dir="ltr">GitHub</span>، ويظهر البلاغ للجميع، فلا تكتب فيه معلومات خاصة.</p>
+        </form>
       </div>
     </div>
   </section>
@@ -150,16 +183,17 @@
 
 <footer class="footer">
   <div class="wrap">
-    <h2 class="mark" aria-label="Form Forge">
-      <span class="m" style="--i:0" aria-hidden="true">F</span><span class="m" style="--i:1" aria-hidden="true">O</span><span class="m" style="--i:2" aria-hidden="true">R</span><span class="m" style="--i:3" aria-hidden="true">M</span><span class="m" style="--i:4" aria-hidden="true">F</span><span class="m" style="--i:5" aria-hidden="true">O</span><span class="m" style="--i:6" aria-hidden="true">R</span><span class="m" style="--i:7" aria-hidden="true">G</span><span class="m" style="--i:8" aria-hidden="true">E</span>
+    <h2 class="mark">
+      <span class="mark-line"><span class="m" style="--i:0; --rise:34px">بلاغةُ</span> <span class="m m-dark" style="--i:1; --rise:18px">الكودِ</span></span>
+      <span class="mark-line"><span class="m" style="--i:2; --rise:40px">فِي</span> <span class="m m-dark" style="--i:3; --rise:24px">أيدٍ</span> <span class="m" style="--i:4; --rise:32px">عَرَبيّةٍ</span></span>
     </h2>
     <div class="foot-row">
       <nav class="links foot-links" aria-label="روابط التذييل">
         <a href="#app">التطبيق</a>
         <a href="#compare">المميزات</a>
         <a href="#download">التنزيل</a>
-        <!-- TODO: رابط المشروع -->
-        <a href="#">المشروع</a>
+        <a href="#support">الدعم</a>
+        <a href="https://github.com/kasmalkhabbaz/FormForge">المشروع</a>
       </nav>
       <p class="copy">© <span dir="ltr">Form Forge</span> — جميع الحقوق محفوظة</p>
       <a class="btn btn-ghost btn-sm" href="#app">أعلى الصفحة</a>
